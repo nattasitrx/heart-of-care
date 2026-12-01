@@ -1,8 +1,34 @@
-# GitHub source package
+# Heart of Care · Pharmacist Stories
+
+<p align="center">
+  <img src="docs/screenshots/episode-1.jpg" alt="Heart of Care, first episode with the mentor pharmacist" width="760">
+</p>
+
+<p align="center">ไทย · 中文（繁體） · English</p>
+
+A visual novel for pharmacy students. You play a new hospital pharmacist who takes over the case of an older patient with Alzheimer's disease and dysphagia from a mentor. You talk with the doctor, the caregiver and your mentor, make the calls on the patient's medicines, and then defend your drug reasoning in a timed quiz.
+
+- **7 scenes, 33 key decisions, 3 risk-review scenes and 4 endings** that depend on patient safety and the trust you build.
+- **A 12-question drug-reasoning quiz** after the case: pH and ionization, formulations, levothyroxine interactions and TSH, modified release, antibiotics, PPIs, chlorhexidine, antipsychotics, ACE inhibitors and MMSE interpretation, each with an explanation and references.
+- **Characters react** with changing expressions, and every answer is timed.
+- **Instructor dashboard** with results per student and per question, filters by class and date, and CSV export. Admin access is protected by a server-side password (PBKDF2, rate limited).
+- Adjustable text size and full Thai, Traditional Chinese and English text.
+
+Adaptation, game design and development: **Nattasit Rattanaphanit** (ณัฐสิทธิ์ รัตนพาณิชย์).
+
+Based on the teaching case [Pharmacist Clinical Training Simulator – Swallowing Difficulties in a Patient with Alzheimer's Disease](https://pharmahht.github.io/Dysphagia2601/) by **Huu Hiep Tran**, Professor 陳崇鈺 Research Team, Kaohsiung Medical University, licensed [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). This adaptation adds new fictional dialogue and characters, anime artwork, timed decisions, emotional mechanics, three languages and revised medication explanations, and is shared under the same license. No endorsement by the original authors or the university is implied. See [LICENSE.txt](LICENSE.txt).
+
+For teaching only. The scores and clinical explanations are not a validated clinical decision-support or assessment tool.
+
+---
+
+## Developer notes (ภาษาไทย)
+
+### GitHub source package
 
 เริ่มจาก [START-HERE-TH.md](START-HERE-TH.md) สำหรับคู่มือ GitHub และการอัปเดตเกมจริง ชุดนี้มีเฉพาะโค้ด ไม่ได้เชื่อม auto-deploy และไม่มีข้อมูลนักศึกษาหรือ secret ของเว็บเดิม
 
-# Heart of Care · Pharmacist Stories
+### Heart of Care · Pharmacist Stories
 
 เกม Visual novel ของเภสัชกร อิงเคสผู้ป่วย Alzheimer’s และ dysphagia พร้อมฉากโรงพยาบาลอนิเมะ
 
